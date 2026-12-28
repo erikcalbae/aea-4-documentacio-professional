@@ -1,3 +1,11 @@
+<script setup>
+import VoiceCommander from '@/components/VoiceCommander.vue'
+</script>
+
 <template>
-  <router-view />
+  <v-app>
+    <v-main>
+      <VoiceCommander />
+    </v-main>
+  </v-app>
 </template>

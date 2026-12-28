@@ -2,7 +2,7 @@
 <html lang="ca">
 <head>
   <meta charset="UTF-8">
-  <title>Manual d'Usuari - Cercador de Pel·lícules</title>
+  <title>Manual d'Usuari - Control per Veu</title>
   <style>
     @page {
       size: A4 portrait;
@@ -17,10 +17,9 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
       color: #1a1a1a;
       background: #ffffff;
-      line-height: 1.35;
+      line-height: 1.38;
       font-size: 11px;
     }
-    /* Capçalera formal */
     .header {
       border-bottom: 2px solid #2b4c7e;
       padding-bottom: 6px;
@@ -46,8 +45,6 @@
       color: #4a5568;
       line-height: 1.3;
     }
-
-    /* Seccions */
     .section {
       margin-bottom: 10px;
     }
@@ -57,15 +54,13 @@
       color: #1a2e4c;
       border-bottom: 1px solid #cbd5e1;
       padding-bottom: 2px;
-      margin-bottom: 4px;
+      margin-bottom: 5px;
     }
     p {
       margin-bottom: 4px;
       color: #2d3748;
       text-align: justify;
     }
-
-    /* Llistes */
     ol, ul {
       margin-left: 18px;
       margin-bottom: 4px;
@@ -77,19 +72,34 @@
     strong {
       color: #1a1a1a;
     }
-
-    /* Blocs de dues columnes per optimitzar espai */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 4px;
+      margin-bottom: 4px;
+      font-size: 10.5px;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 4px 8px;
+      text-align: left;
+    }
+    th {
+      background: #f1f5f9;
+      color: #1a2e4c;
+      font-weight: 700;
+    }
     .grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
-      margin-bottom: 9px;
+      margin-bottom: 10px;
     }
     .block {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
       border-radius: 4px;
-      padding: 7px 9px;
+      padding: 8px 10px;
     }
     .block-title {
       font-size: 11.5px;
@@ -97,8 +107,6 @@
       color: #1a2e4c;
       margin-bottom: 4px;
     }
-
-    /* Peu de pàgina */
     .footer {
       border-top: 1px solid #cbd5e1;
       margin-top: 10px;
@@ -114,7 +122,7 @@
 
   <div class="header">
     <div>
-      <h1>MANUAL D'USUARI — CERCADOR DE PEL·LÍCULES</h1>
+      <h1>MANUAL D'USUARI — CONTROL PER VEU</h1>
       <div class="subtitle">Guia d'ús senzilla per a l'usuari final | Aplicació Web</div>
     </div>
     <div class="header-meta">
@@ -124,71 +132,87 @@
   </div>
 
   <div class="section">
-    <div class="section-title">1. Introducció</div>
+    <div class="section-title">1. Què és aquesta aplicació?</div>
     <p>
-      Aquesta aplicació web està pensada per permetre a qualsevol persona cercar pel·lícules i sèries d'arreu del món d'una manera fàcil i ràpida. A través de la plataforma es poden consultar els cartells oficials, l'any d'estrena, el format i la informació detallada com ara la sinopsi, el director, els actors i la puntuació internacional de cada producció.
+      <strong>Control per Veu</strong> és una aplicació web senzilla que permet interactuar amb la pantalla parlant pel micròfon, sense necessitat d'escriure al teclat. Només cal prémer un botó i dir una ordre en català perquè l'aplicació respongui amb missatges o canviï l'aspecte visual (mode clar o mode fosc).
     </p>
   </div>
 
   <div class="section">
-    <div class="section-title">2. Accés al servei</div>
+    <div class="section-title">2. Què necessites per començar?</div>
     <p>
-      Per començar a fer servir l'aplicació només cal obrir un navegador web habitual (Google Chrome, Microsoft Edge, Mozilla Firefox o Safari) i introduir l'adreça del servei. No es requereix cap procés de registre, inici de sessió ni instal·lació de programari addicional a l'ordinador.
+      No cal instal·lar cap programa ni crear cap compte d'usuari. Només necessites obrir l'adreça de l'aplicació amb <strong>Google Chrome</strong> o <strong>Microsoft Edge</strong>, disposar d'un <strong>micròfon</strong> connectat (o el del portàtil) i tenir connexió a Internet activa.
     </p>
   </div>
 
   <div class="section">
-    <div class="section-title">3. Procediment per a cercar títols</div>
+    <div class="section-title">3. Com utilitzar l'aplicació pas a pas</div>
     <ol>
-      <li><strong>Localitzar el camp de text:</strong> A la zona superior de la pantalla trobareu el requadre de cerca sota la indicació "Títol de la pel·lícula".</li>
-      <li><strong>Introduir el nom:</strong> Escriviu el títol que vulgueu trobar (per exemple: Batman, Inception, Titanic, etc.).</li>
-      <li><strong>Iniciar la cerca:</strong> Feu clic sobre el botó blau "Cercar" o bé premeu directament la tecla Enter del vostre teclat.</li>
-      <li><strong>Revisar els resultats:</strong> A la pantalla apareixeran les targetes amb totes les coincidències disponibles, mostrant la caràtula oficial, el títol complet, l'any de publicació i una etiqueta que indica si és una pel·lícula o una sèrie.</li>
+      <li><strong>Obrir la pantalla principal:</strong> Veuràs una targeta centrada amb el títol "Control per Veu", una icona de micròfon, l'estat "En espera" i el botó blau <strong>Escolta</strong>.</li>
+      <li><strong>Activar el micròfon:</strong> Fes clic al botó <strong>Escolta</strong>. La primera vegada que hi entris, el navegador et preguntarà si vols permetre l'ús del micròfon; selecciona <strong>Permet</strong>.</li>
+      <li><strong>Dir una comanda:</strong> Quan el micròfon es posi en color vermell i aparegui el text "Escoltant...", digues en veu alta i clara una de les ordres disponibles. Mentre parles, veuràs en pantalla el text que el sistema està detectant.</li>
+      <li><strong>Veure el resultat:</strong> En acabar de parlar, l'aplicació deixarà d'escoltar automàticament i mostrarà la resposta a la targeta. Per donar una nova ordre, només has de tornar a prémer <strong>Escolta</strong>.</li>
     </ol>
+  </div>
+
+  <div class="section">
+    <div class="section-title">4. Ordres de veu disponibles</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 28%;">Què has de dir</th>
+          <th>Què fa l'aplicació</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>"saluda"</strong></td>
+          <td>Mostra un missatge de benvinguda i canvia el color de la targeta a verd.</td>
+        </tr>
+        <tr>
+          <td><strong>"ajuda"</strong></td>
+          <td>Mostra un breu missatge informatiu explicant que és una prova de concepte.</td>
+        </tr>
+        <tr>
+          <td><strong>"esborra"</strong> o <strong>"borrar"</strong></td>
+          <td>Neteja el missatge actual i retorna la targeta al seu estat i color inicials.</td>
+        </tr>
+        <tr>
+          <td><strong>"mode fosc"</strong></td>
+          <td>Canvia els colors de tota la pantalla a un fons fosc, més còmode amb poca llum.</td>
+        </tr>
+        <tr>
+          <td><strong>"mode clar"</strong></td>
+          <td>Torna la pantalla al disseny clar original.</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
 
   <div class="grid-2">
     <div class="block">
-      <div class="block-title">4. Consulta de detalls complets</div>
-      <p>
-        A la part inferior de cada fitxa trobareu el botó "Més informació". Si hi feu clic, s'obrirà una finestra emergent amb la fitxa tècnica ampliada:
-      </p>
+      <div class="block-title">5. Indicadors de la pantalla</div>
       <ul>
-        <li><strong>Sinopsi completa:</strong> Resum i explicació de l'argument.</li>
-        <li><strong>Dades tècniques:</strong> Gènere, durada i any d'estrena.</li>
-        <li><strong>Repartiment:</strong> Director/a i llista d'actors principals.</li>
-        <li><strong>Puntuació:</strong> Nota oficial a la base de dades IMDb.</li>
+        <li><strong>En espera:</strong> El micròfon està apagat i el botó "Escolta" està llest per prémer.</li>
+        <li><strong>Escoltant...:</strong> El micròfon està actiu i en vermell; ja pots parlar.</li>
+        <li><strong>Detectant:</strong> Mostra provisionalment les paraules que s'estan reconeixent.</li>
+        <li><strong>Avís inferior vermell:</strong> Apareix 3 segons si dius una frase que no coincideix amb cap ordre.</li>
       </ul>
-      <p style="margin-top: 3px;">
-        Per tancar aquesta finestra i continuar navegant, premeu el botó "Tancar" o feu clic a fora de la finestra.
-      </p>
     </div>
 
     <div class="block">
-      <div class="block-title">5. Neteja i noves cerques</div>
-      <p>
-        Podeu fer tantes consultes com necessiteu sense cap mena de límit:
-      </p>
+      <div class="block-title">6. Resolució de problemes freqüents</div>
       <ul>
-        <li><strong>Botó "Netejar":</strong> Buida tant la graella de resultats com el camp de cerca per deixar l'aplicació en el seu estat inicial.</li>
-        <li><strong>Icona d'esborrar:</strong> Situada dins del propi camp de text, permet esborrar ràpidament el text introduït.</li>
-        <li><strong>Indicador de càrrega:</strong> Si apareix un cercle giratori, significa que s'estan obtenint les dades del servidor.</li>
+        <li><strong>Navegador no compatible:</strong> Si surt un avís vermell i el botó està bloquejat, obre la pàgina amb Chrome o Edge.</li>
+        <li><strong>No em sent:</strong> Comprova que has acceptat el permís del micròfon a la barra d'adreces i que no estigui silenciat.</li>
+        <li><strong>No entén l'ordre:</strong> Parla a poc a poc, evita soroll de fons i assegura't d'incloure una de les paraules de la taula.</li>
       </ul>
     </div>
   </div>
 
-  <div class="section">
-    <div class="section-title">6. Resolució de dubtes freqüents</div>
-    <ul>
-      <li><strong>No es troba cap resultat:</strong> Reviseu que el títol estigui ben escrit. Com que el catàleg és internacional, introduir el títol original en anglès (per exemple, <em>The Lord of the Rings</em>) sol oferir millors resultats.</li>
-      <li><strong>Avís de camp buit:</strong> Si premeu "Cercar" sense escriure res, apareixerà un missatge indicant que heu d'introduir almenys una paraula.</li>
-      <li><strong>Problemes de connexió:</strong> Si apareix un avís vermell d'error, comproveu que el dispositiu disposi de connexió a Internet activa.</li>
-    </ul>
-  </div>
-
   <div class="footer">
-    <div><strong>Autor:</strong> Erik Calvo Baeza · <strong>Mòdul:</strong> Desenvolupament d'Interfícies (AEA 4)</div>
-    <div>Projecte: Cercador de Pel·lícules · Curs 2026-2027 · Pàgina 1 de 1</div>
+    <div><strong>Autor:</strong> Erik Calvo Baeza · <strong>Mòdul:</strong> Desenvolupament d'Interfícies (Activitat 4)</div>
+    <div>Projecte: Control per Veu (AEA 3) · Curs 2026-2027 · Pàgina 1 de 1</div>
   </div>
 
 </body>
